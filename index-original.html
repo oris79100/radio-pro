@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07080f">
 <meta name="description" content="راديو العالم — محطات راديو من كل دول العالم وقنوات تلفزيون مباشرة، مجانًا وبدون حساب.">
-<title>راديو العالم — Radio World</title>
+<title>برو ميديا — Radio Pro</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c6cff'/%3E%3Cstop offset='.55' stop-color='%2300d4ff'/%3E%3Cstop offset='1' stop-color='%23ff5fa2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='white' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='white'/%3E%3Cpath d='M32 17v-6M32 53v-6M17 32h-6M53 32h-6' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -282,8 +282,8 @@ body.light .toast{background:#141828}
 <!-- Splash -->
 <div id="splash" role="status" aria-label="Loading">
   <div class="splash-logo"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="15" stroke="#fff" stroke-width="4"/><circle cx="32" cy="32" r="5" fill="#fff"/><path d="M32 17v-6M32 53v-6M17 32h-6M53 32h-6" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
-  <div class="splash-name">راديو العالم</div>
-  <div class="splash-sub">Radio World &middot; راديو وتلفزيون من كل العالم</div>
+  <div class="splash-name">برو ميديا</div>
+  <div class="splash-sub">Radio Pro &middot; راديو وتلفزيون من كل العالم</div>
   <div class="splash-bar"><i></i></div>
 </div>
 
@@ -291,7 +291,7 @@ body.light .toast{background:#141828}
   <header class="top">
     <button class="iconbtn" id="back" hidden aria-label="Back">&#8592;</button>
     <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="15" stroke="#fff" stroke-width="4"/><circle cx="32" cy="32" r="5" fill="#fff"/><path d="M32 17v-6M32 53v-6M17 32h-6M53 32h-6" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
-    <div class="brand"><b id="title">راديو العالم</b><span id="subtitle">190+ دولة &middot; آلاف المحطات &middot; مجانًا</span></div>
+    <div class="brand"><b id="title">برو ميديا</b><span id="subtitle">190+ دولة &middot; آلاف المحطات &middot; مجانًا</span></div>
     <button class="iconbtn" id="langbtn" aria-label="Language">🌐</button>
     <button class="iconbtn" id="gear" aria-label="Settings">⚙️</button>
   </header>
@@ -348,7 +348,7 @@ const debounce=(fn,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f
 
 /* ================= i18n: Arabic + English ================= */
 const STR={
-ar:{app:"راديو العالم",radio:"راديو",tv:"تلفزيون",chat:"شات",sRadio:"ابحث عن محطة...",sTv:"ابحث عن قناة...",browse:"تصفح المحطات",country:"حسب الدولة",genre:"حسب النوع",lang:"حسب اللغة",fav:"المفضلة",recent:"سمعتها قريب",popular:"الأشهر في العالم",load:"بحمّل...",none:"مفيش نتايج",err:"مقدرتش أحمّل. اتأكد من النت وجرّب تاني.",more:"عرض المزيد",pick:"اختار محطة وشغلها",conn:"بيتصل...",play:"شغّال دلوقتي",stop:"واقف",perr:"المحطة دي مش شغالة دلوقتي، جرّب غيرها",set:"الإعدادات",uiLang:"لغة التطبيق",chan:"قنوات",st:"محطة",all:"كل القنوات",gArab:"أخبار عربية",gWorld:"أخبار عالمية",gLang:"بلغات تانية",live:"مباشر",hint:"بث رسمي مجاني. لو قناة مش بتشتغل ممكن تكون محجوبة في بلدك.",theme:"المظهر",day:"نهاري",night:"ليلي",color:"لون التطبيق",weather:"الطقس",myLoc:"استخدم موقعي",cityPh:"اكتب اسم مدينة...",recs:"التسجيلات",recNote:"التسجيل للاستخدام الشخصي فقط. ممنوع إعادة نشره.",emptyFavT:"لسه مفيش مفضلة",emptyFavP:"اضغط على القلب ❤️ جنب أي محطة عشان تلاقيها هنا بسرعة.",emptyRecentT:"لسه ماسمعتش حاجة",emptyRecentP:"شغّل أي محطة، وهتظهر هنا عشان ترجعلها بضغطة واحدة.",emptySearchT:"مفيش نتايج",emptySearchP:"جرّب كلمة تانية، أو اسم محطة، أو اسم دولة زي مصر أو BBC.",goHome:"رجوع للرئيسية",sub:"190+ دولة · آلاف المحطات · مجانًا",
+ar:{app:"برو ميديا",radio:"راديو",tv:"تلفزيون",chat:"شات",sRadio:"ابحث عن محطة...",sTv:"ابحث عن قناة...",browse:"تصفح المحطات",country:"حسب الدولة",genre:"حسب النوع",lang:"حسب اللغة",fav:"المفضلة",recent:"سمعتها قريب",popular:"الأشهر في العالم",load:"بحمّل...",none:"مفيش نتايج",err:"مقدرتش أحمّل. اتأكد من النت وجرّب تاني.",more:"عرض المزيد",pick:"اختار محطة وشغلها",conn:"بيتصل...",play:"شغّال دلوقتي",stop:"واقف",perr:"المحطة دي مش شغالة دلوقتي، جرّب غيرها",set:"الإعدادات",uiLang:"لغة التطبيق",chan:"قنوات",st:"محطة",all:"كل القنوات",gArab:"أخبار عربية",gWorld:"أخبار عالمية",gLang:"بلغات تانية",live:"مباشر",hint:"بث رسمي مجاني. لو قناة مش بتشتغل ممكن تكون محجوبة في بلدك.",theme:"المظهر",day:"نهاري",night:"ليلي",color:"لون التطبيق",weather:"الطقس",myLoc:"استخدم موقعي",cityPh:"اكتب اسم مدينة...",recs:"التسجيلات",recNote:"التسجيل للاستخدام الشخصي فقط. ممنوع إعادة نشره.",emptyFavT:"لسه مفيش مفضلة",emptyFavP:"اضغط على القلب ❤️ جنب أي محطة عشان تلاقيها هنا بسرعة.",emptyRecentT:"لسه ماسمعتش حاجة",emptyRecentP:"شغّل أي محطة، وهتظهر هنا عشان ترجعلها بضغطة واحدة.",emptySearchT:"مفيش نتايج",emptySearchP:"جرّب كلمة تانية، أو اسم محطة، أو اسم دولة زي مصر أو BBC.",goHome:"رجوع للرئيسية",sub:"190+ دولة · آلاف المحطات · مجانًا",
 dirT:"دليل القنوات العالمي",dirN:"أكثر من 8000 قناة مجانية من دليل عام · بعضها قد لا يعمل أو يكون محجوبًا في بلدك",dirQ:"ابحث في الدليل...",allC:"كل الدول",dirCats:"التصنيفات",dirCountries:"الدول",dirBack:"كل الدول",dirChan:"قناة",dirLoad:"بيحمّل الدليل...",dirHint:"اختار دولة أو تصنيف عشان تشوف القنوات"},
 en:{app:"Radio World",radio:"Radio",tv:"TV",chat:"Chat",sRadio:"Search for a station...",sTv:"Search for a channel...",browse:"Browse stations",country:"By country",genre:"By genre",lang:"By language",fav:"Favorites",recent:"Recently played",popular:"Popular worldwide",load:"Loading...",none:"No results",err:"Could not load. Check your connection and try again.",more:"Show more",pick:"Pick a station and press play",conn:"Connecting...",play:"Playing now",stop:"Paused",perr:"This one is not working right now, try another",set:"Settings",uiLang:"App language",chan:"channels",st:"stations",all:"All channels",gArab:"Arab news",gWorld:"World news",gLang:"Other languages",live:"Live",hint:"Official free streams. If a channel does not play, it may be blocked in your country.",theme:"Appearance",day:"Day",night:"Night",color:"App color",weather:"Weather",myLoc:"Use my location",cityPh:"Type a city name...",recs:"Recordings",recNote:"Recordings are for your personal use only. Please do not republish them.",emptyFavT:"No favorites yet",emptyFavP:"Tap the heart ❤️ next to any station and it will show up here.",emptyRecentT:"Nothing played yet",emptyRecentP:"Play any station and it will appear here for one-tap replay.",emptySearchT:"No results",emptySearchP:"Try another word, a station name, or a country like Egypt or BBC.",goHome:"Back home",sub:"190+ countries · Thousands of stations · Free",
 dirT:"World channel directory",dirN:"8,000+ free channels from a public directory · some may not work or may be blocked in your country",dirQ:"Search the directory...",allC:"All countries",dirCats:"Categories",dirCountries:"Countries",dirBack:"All countries",dirChan:"channels",dirLoad:"Loading directory...",dirHint:"Pick a country or a category to see its channels"}};
@@ -999,4 +999,3 @@ setTimeout(()=>$('splash').classList.add('hide'),2200);
 </script>
 </body>
 </html>
-

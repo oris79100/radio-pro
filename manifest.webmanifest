@@ -1,0 +1,10 @@
+{
+  "name": "برو ميديا",
+  "short_name": "برو ميديا",
+  "description": "راديو وتلفزيون عالمي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone"
+}
